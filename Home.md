@@ -14,15 +14,15 @@ REMARK 1 :
 
 
 """
+
 REMARK 2 :
     weighted rating IMDB (WR) = (v ÷ (v+m)) × R + (m ÷ (v+m)) × C
-
     Where:
-
     R = average for the movie (mean) = (Rating)
     v = number of votes for the movie = (votes)
     m = minimum votes required to be listed in the Top 250 (currently 25,000)
     C = the mean vote across the whole report
+
 """
 
 
