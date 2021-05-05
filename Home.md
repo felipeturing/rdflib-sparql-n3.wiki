@@ -15,7 +15,7 @@ REMARK 1 :
 
 REMARK 2 :
 
-    weighted rating IMDB (WR) = (v ÷ (v+m)) × R + (m ÷ (v+m)) × C
+    Weighted rating IMDB (WR) = (v ÷ (v+m)) × R + (m ÷ (v+m)) × C
     Where:
     R = average for the movie (mean) = (Rating)
     v = number of votes for the movie = (votes)
