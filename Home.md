@@ -6,8 +6,8 @@ REMARK 1 :
     g = Graph()
     g.parse('dicom.owl')
     q =
-    [poner 3 comillas] SELECT ?c WHERE { ?c rdf:type owl:Class .
-           FILTER (!isBlank(?c)) } [poner 3 comillas]
+    """ SELECT ?c WHERE { ?c rdf:type owl:Class .
+           FILTER (!isBlank(?c)) }"""
 
     qres = g.query(q)
 
