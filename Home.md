@@ -24,8 +24,8 @@ REMARK 2 :
 
 
 
-"""
 REMARK 3 :
+
     References :
         RDF 1.1 Turtle : https://www.w3.org/TR/turtle/
         FOAF specification : http://xmlns.com/foaf/spec/
@@ -34,4 +34,3 @@ REMARK 3 :
         SPARQL Query Language for RDF : https://www.w3.org/TR/rdf-sparql-query/#modDistinct
         Querying with SPARQL : https://rdflib.readthedocs.io/en/stable/intro_to_sparql.html
         Working with SPARQL : https://rdfextras.readthedocs.io/en/latest/working_with.html
-"""
