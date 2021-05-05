@@ -8,7 +8,6 @@ REMARK 1 :
     q =
     """ SELECT ?c WHERE { ?c rdf:type owl:Class .
            FILTER (!isBlank(?c)) }"""
-
     qres = g.query(q)
 
 """
