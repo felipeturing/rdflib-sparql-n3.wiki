@@ -2,6 +2,7 @@ Welcome to the rdf-cc421-pc1 wiki!
 
 """
 REMARK 1 :
+
     from rdflib import Graph
     g = Graph()
     g.parse('dicom.owl')
