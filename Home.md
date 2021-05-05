@@ -1,4 +1,4 @@
-Welcome to the rdf-cc421-pc1 wiki!
+Welcome to the repository wiki!
 
 
 REMARK 1 :
