@@ -1,6 +1,6 @@
 Welcome to the rdf-cc421-pc1 wiki!
 
-"""
+
 REMARK 1 :
 
     from rdflib import Graph
@@ -11,12 +11,10 @@ REMARK 1 :
            FILTER (!isBlank(?c)) }"""
     qres = g.query(q)
 
-"""
 
-
-"""
 
 REMARK 2 :
+
     weighted rating IMDB (WR) = (v ÷ (v+m)) × R + (m ÷ (v+m)) × C
     Where:
     R = average for the movie (mean) = (Rating)
@@ -24,7 +22,6 @@ REMARK 2 :
     m = minimum votes required to be listed in the Top 250 (currently 25,000)
     C = the mean vote across the whole report
 
-"""
 
 
 """
